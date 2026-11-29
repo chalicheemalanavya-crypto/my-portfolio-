@@ -222,3 +222,61 @@ footer {
         max-width: 350px;
     }
 }
+
+/* PROFESSIONAL UI UPGRADE */
+
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #0f172a;
+}
+
+nav a {
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 55px);
+    font-weight: bold;
+}
+
+.btn {
+    display: inline-block;
+    transition: 0.3s ease;
+    font-weight: bold;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px #38bdf855;
+}
+
+.project-card {
+    transition: 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 25px #00000055;
+}
+
+.skill {
+    transition: 0.3s ease;
+}
+
+.skill:hover {
+    background: #38bdf8;
+    color: #0f172a;
+    transform: scale(1.05);
+}
