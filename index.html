@@ -4,119 +4,460 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+
+    <title>Spice Garden | Premium Dining Experience</title>
+
+    <meta name="description" content="Discover delicious food, exceptional hospitality and a memorable dining experience at Spice Garden.">
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <header>
-        <nav>
-            <h2>MyPortfolio.</h2>
+    <!-- NAVIGATION -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">
+                SPICE <span>GARDEN.</span>
+            </a>
 
-            <ul>
+            <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#reservation">Reservations</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
+
+            <a href="#reservation" class="nav-btn">Reserve a Table</a>
         </nav>
     </header>
 
-    <section id="home" class="hero">
-        <h1>Hello, I'm a Web Developer</h1>
-        <h2>I Build Modern Websites</h2>
-        <p>
-            I create responsive and user-friendly
-            websites for businesses and individuals.
-        </p>
 
-        <a href="#projects" class="btn">View My Work</a>
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">WELCOME TO SPICE GARDEN</p>
+
+            <h1>
+                Experience The
+                <span>Art Of Fine Dining</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover exceptional flavours, fresh ingredients
+                and unforgettable moments in every bite.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#menu" class="primary-btn">Explore Our Menu</a>
+                <a href="#reservation" class="secondary-btn">Book a Table</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about section-padding" id="about">
+        <div class="about-image">
+            <img
+                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900"
+                alt="Elegant Spice Garden restaurant interior"
+            >
+        </div>
+
+        <div class="about-content">
+            <p class="subtitle">OUR STORY</p>
+
+            <h2>
+                A Passion For
+                <span>Exceptional Taste</span>
+            </h2>
+
+            <p>
+                Welcome to Spice Garden, where great food meets
+                warm hospitality. We bring together carefully
+                selected ingredients, rich flavours and a
+                memorable dining atmosphere.
+            </p>
+
+            <p>
+                Every dish is prepared with attention to detail,
+                creating a special experience for every guest.
+            </p>
+
+            <a href="#menu" class="primary-btn">Discover Our Menu</a>
+        </div>
+    </section>
+
+
+    <!-- MENU SECTION -->
+    <section class="menu section-padding" id="menu">
+
+        <div class="section-heading">
+            <p class="subtitle">OUR MENU</p>
+
+            <h2>Discover Our <span>Delicious Menu</span></h2>
+
+            <p>
+                Explore our selection of delicious dishes
+                prepared with fresh ingredients.
+            </p>
+        </div>
+
+        <!-- MENU CARDS -->
+        <div class="menu-container">
+
+            <div class="menu-card">
+                <img
+                    src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600"
+                    alt="Garden special pizza"
+                >
+                <div class="menu-info">
+                    <h3>Garden Special Pizza</h3>
+                    <p>Fresh vegetables, cheese and signature flavours.</p>
+                    <span>₹299</span>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img
+                    src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600"
+                    alt="Fresh garden salad"
+                >
+                <div class="menu-info">
+                    <h3>Fresh Garden Salad</h3>
+                    <p>A refreshing blend of seasonal ingredients.</p>
+                    <span>₹199</span>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img
+                    src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600"
+                    alt="Chef's grilled special"
+                >
+                <div class="menu-info">
+                    <h3>Chef's Grilled Special</h3>
+                    <p>Richly seasoned and perfectly grilled.</p>
+                    <span>₹349</span>
+                </div>
+            </div>
+
+            <!-- EXTRA DISHES: HIDDEN INITIALLY -->
+
+            <div class="menu-card extra-dish">
+                <img
+                    src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600"
+                    alt="Classic burger"
+                >
+                <div class="menu-info">
+                    <h3>Classic Burger</h3>
+                    <p>A delicious burger with fresh vegetables and sauce.</p>
+                    <span>₹179</span>
+                </div>
+            </div>
+
+            <div class="menu-card extra-dish">
+                <img
+                    src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=600"
+                    alt="Italian pasta"
+                >
+                <div class="menu-info">
+                    <h3>Italian Pasta</h3>
+                    <p>Creamy pasta prepared with herbs and special sauce.</p>
+                    <span>₹229</span>
+                </div>
+            </div>
+
+            <div class="menu-card extra-dish">
+                <img
+                    src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=600"
+                    alt="Indian paneer curry"
+                >
+                <div class="menu-info">
+                    <h3>Paneer Butter Masala</h3>
+                    <p>Soft paneer in a rich and creamy tomato gravy.</p>
+                    <span>₹259</span>
+                </div>
+            </div>
+
+            <div class="menu-card extra-dish">
+                <img
+                    src="https://images.unsplash.com/photo-1563379091339-03246963d96c?w=600"
+                    alt="Traditional biryani"
+                >
+                <div class="menu-info">
+                    <h3>Special Veg Biryani</h3>
+                    <p>Fragrant rice cooked with vegetables and spices.</p>
+                    <span>₹249</span>
+                </div>
+            </div>
+
+            <div class="menu-card extra-dish">
+                <img
+                    src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600"
+                    alt="Chocolate dessert"
+                >
+                <div class="menu-info">
+                    <h3>Chocolate Dessert</h3>
+                    <p>A delightful sweet treat to finish your meal.</p>
+                    <span>₹149</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- VIEW MORE BUTTON -->
+        <div class="view-more-container">
+            <button id="viewMoreBtn" class="primary-btn" type="button">
+                View More Dishes
+            </button>
+        </div>
 
     </section>
-<!-- ABOUT SECTION -->
-<section id="about" class="about">
-    <h2>About Me</h2>
 
-    <p>
-        I am a passionate Web Developer who loves
-        creating modern, responsive and user-friendly
-        websites. I enjoy turning ideas into
-        beautiful digital experiences.
-    </p>
 
-    <p>
-        My goal is to help businesses build
-        their online presence through creative
-        and effective web solutions.
-    </p>
-</section>
+    <!-- CHEF SPECIALS -->
+    <section class="specials section-padding" id="specials">
+        <div class="special-content">
+            <p class="subtitle">CHEF'S RECOMMENDATION</p>
 
-<!-- PROJECTS SECTION -->
-<section id="projects" class="projects">
+            <h2>
+                Made With Love,
+                <span>Served With Passion</span>
+            </h2>
 
-    <h2>My Projects</h2>
-
-    <div class="project-container">
-
-        <div class="project-card">
-            <h3>Restaurant Website</h3>
             <p>
-                A modern restaurant website
-                with responsive design.
+                Enjoy specially selected dishes crafted
+                to bring delicious flavours to your table.
             </p>
-            <span>HTML | CSS | JavaScript</span>
+
+            <a href="#menu" class="primary-btn">Explore Our Menu</a>
+        </div>
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+    <section class="services section-padding" id="services">
+
+        <div class="section-heading">
+            <p class="subtitle">WHAT WE OFFER</p>
+            <h2>Our <span>Services</span></h2>
+            <p>Enjoy great food and thoughtful service for every occasion.</p>
         </div>
 
-        <div class="project-card">
-            <h3>Personal Portfolio</h3>
+        <div class="services-container">
+
+            <div class="service-card">
+                <div class="service-icon">🍽️</div>
+                <h3>Fine Dine-In</h3>
+                <p>Enjoy delicious meals in a comfortable dining atmosphere.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🛎️</div>
+                <h3>Table Service</h3>
+                <p>Our serving team is ready to assist you throughout your meal.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🛍️</div>
+                <h3>Takeaway</h3>
+                <p>Order your favourite dishes and enjoy them wherever you like.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🎉</div>
+                <h3>Special Events</h3>
+                <p>Plan family gatherings and celebrations with us.</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- TABLE RESERVATION SECTION -->
+    <section class="reservation section-padding" id="reservation">
+
+        <div class="section-heading">
+            <p class="subtitle">BOOK YOUR EXPERIENCE</p>
+
+            <h2>Reserve Your <span>Table</span></h2>
+
             <p>
-                A personal website showcasing
-                my skills and projects.
+                Planning a special meal? Send us your reservation request.
             </p>
-            <span>HTML | CSS</span>
         </div>
 
-    </div>
+        <div class="reservation-container">
 
-</section>
-<li><a href="#skills">Skills</a></li>
+            <form id="reservationForm" class="reservation-form">
 
-<!-- SKILLS SECTION -->
-<section id="skills" class="skills">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="customerName">Full Name</label>
+                        <input
+                            type="text"
+                            id="customerName"
+                            name="customerName"
+                            placeholder="Enter your name"
+                            required
+                        >
+                    </div>
 
-    <h2>My Skills</h2>
+                    <div class="form-group">
+                        <label for="customerPhone">Phone Number</label>
+                        <input
+                            type="tel"
+                            id="customerPhone"
+                            name="customerPhone"
+                            placeholder="Enter your phone number"
+                            required
+                        >
+                    </div>
+                </div>
 
-    <div class="skills-container">
-        <div class="skill">HTML5</div>
-        <div class="skill">CSS3</div>
-        <div class="skill">JavaScript</div>
-        <div class="skill">Responsive Design</div>
-        <div class="skill">Git & GitHub</div>
-        <div class="skill">React (Learning)</div>
-    </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="bookingDate">Reservation Date</label>
+                        <input
+                            type="date"
+                            id="bookingDate"
+                            name="bookingDate"
+                            required
+                        >
+                    </div>
 
-</section>
+                    <div class="form-group">
+                        <label for="bookingTime">Reservation Time</label>
+                        <input
+                            type="time"
+                            id="bookingTime"
+                            name="bookingTime"
+                            required
+                        >
+                    </div>
+                </div>
 
-<!-- CONTACT SECTION -->
-<section id="contact" class="contact">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="guestCount">Number of Guests</label>
+                        <select id="guestCount" name="guestCount" required>
+                            <option value="">Select guests</option>
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5">5 Guests</option>
+                            <option value="6">6 Guests</option>
+                            <option value="7">7 Guests</option>
+                            <option value="8">8 Guests</option>
+                            <option value="9+">9+ Guests</option>
+                        </select>
+                    </div>
 
-    <h2>Contact Me</h2>
+                    <div class="form-group">
+                        <label for="occasion">Occasion</label>
+                        <select id="occasion" name="occasion">
+                            <option value="Regular Dining">Regular Dining</option>
+                            <option value="Birthday">Birthday</option>
+                            <option value="Anniversary">Anniversary</option>
+                            <option value="Family Gathering">Family Gathering</option>
+                            <option value="Business Meeting">Business Meeting</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                </div>
 
-    <p>Have a project in mind? Let's work together!</p>
+                <div class="form-group">
+                    <label for="specialRequest">Special Requests</label>
+                    <textarea
+                        id="specialRequest"
+                        name="specialRequest"
+                        rows="4"
+                        placeholder="Any seating preferences or special requests?"
+                    ></textarea>
+                </div>
 
-    <a href="mailto:chalicheemalanavya@gmail.com" class="btn">
-        Send Me an Email
-    </a>
+                <button type="submit" class="primary-btn">
+                    Submit Reservation Request
+                </button>
 
-</section>
+                <p id="bookingMessage" class="booking-message" aria-live="polite"></p>
 
-<footer>
-    <p>© 2026 My Portfolio. All Rights Reserved.</p>
-</footer>
+                <p class="form-note">
+                    This demo form displays a confirmation on this website.
+                    A real reservation requires a connected booking system.
+                </p>
+
+            </form>
+        </div>
+    </section>
 
 
+    <!-- CONTACT SECTION -->
+    <section class="contact section-padding" id="contact">
+
+        <div class="section-heading">
+            <p class="subtitle">GET IN TOUCH</p>
+
+            <h2>We'd Love To <span>Hear From You</span></h2>
+
+            <p>Visit us or contact our team for more information.</p>
+        </div>
+
+        <div class="contact-details">
+
+            <div class="contact-card">
+                <h3>Our Location</h3>
+                <p>Your Restaurant Address</p>
+            </div>
+
+            <div class="contact-card">
+                <h3>Opening Hours</h3>
+                <p>Monday – Sunday</p>
+                <p>11:00 AM – 10:00 PM</p>
+            </div>
+
+            <div class="contact-card">
+                <h3>Contact Us</h3>
+                <p>Your Contact Number</p>
+                <p>your-email@example.com</p>
+            </div>
+
+        </div>
+
+    </section>
 
 
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="#home" class="logo">
+            SPICE <span>GARDEN.</span>
+        </a>
+
+        <p>Crafted with passion. Served with love.</p>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#services">Services</a>
+            <a href="#reservation">Reservations</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 Spice Garden. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
+
 </body>
 </html>
